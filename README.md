@@ -7,7 +7,7 @@ Miembro del Sistema Estatal de Investigadores de Coahuila (SEIC).
 
 📍 San Luis Potosí, México
 
-🔗 [ResearchGate](https://www.researchgate.net/profile/Jose-Juan-Torres-Martinez) · [Google Scholar](https://scholar.google.com/citations?user=67CyOA8AAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59500534900)
+🔗 [ResearchGate](https://www.researchgate.net/profile/Jose-Juan-Torres-Martinez) · [Google Scholar](https://scholar.google.com/citations?user=67CyOA8AAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59500534900) · [LinkedIn](https://www.linkedin.com/in/jose-juan-torres-martinez/) · [ORCID](https://orcid.org/0009-0002-0033-2286)
 
 ✉️ josejuan.torres@uaslp.mx · juan-torres@uadec.edu.mx
 
