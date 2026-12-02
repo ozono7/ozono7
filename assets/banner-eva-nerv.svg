@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Dr. José Juan Torres Martínez — Biotecnología Molecular, Bioinformática e IA Aplicada">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="55%" stop-color="#131625"/>
+      <stop offset="100%" stop-color="#1A132B"/>
+    </linearGradient>
+    <linearGradient id="evaStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8E7CC3"/>
+      <stop offset="35%" stop-color="#90EE90"/>
+      <stop offset="70%" stop-color="#FF1493"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+    <pattern id="nervGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#252A40" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base NERV HUD Canvas -->
+  <rect width="1200" height="280" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#nervGrid)"/>
+
+  <!-- Tactical geometric accents (EVA-01 & EVA-02) -->
+  <polygon points="940,0 1200,0 1200,280 860,280" fill="#5E4396" opacity="0.16"/>
+  <polygon points="1030,0 1200,0 1200,280 960,280" fill="#FF1493" opacity="0.09"/>
+  <line x1="940" y1="0" x2="860" y2="280" stroke="#90EE90" stroke-width="1.5" opacity="0.45"/>
+  <line x1="955" y1="0" x2="875" y2="280" stroke="#FF6B00" stroke-width="1.2" opacity="0.55"/>
+
+  <!-- Top & bottom signature bars -->
+  <rect x="0" y="0" width="1200" height="5" fill="url(#evaStripe)"/>
+  <rect x="0" y="275" width="1200" height="5" fill="url(#evaStripe)"/>
+
+  <!-- Outer frame -->
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="13" fill="none" stroke="#3B4058" stroke-width="1.5"/>
+
+  <!-- Left HUD telemetry header -->
+  <rect x="46" y="34" width="10" height="10" fill="#90EE90"/>
+  <text x="66" y="43" fill="#90EE90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.2">
+    MAGI SYSTEM // BIOINFORMATICS · BIOPROCESSES · APPLIED AI
+  </text>
+
+  <!-- Main Name -->
+  <text x="46" y="114" fill="#F2F4F8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">
+    Dr. José Juan Torres Martínez
+  </text>
+
+  <!-- Academic Subtitle -->
+  <text x="46" y="152" fill="#C5B4E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">
+    Doctor en Ciencias en Bioprocesos (UASLP) · Maestro en Ingeniería Bioquímica (UAdeC)
+  </text>
+
+  <!-- Research Focus -->
+  <text x="46" y="185" fill="#A6AEC8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    Transcriptómica de microalgas · Bioinformática reproducible en R y Python · IA aplicada · Docencia abierta
+  </text>
+
+  <!-- Bottom-left status badges -->
+  <g transform="translate(46, 212)">
+    <rect x="0" y="0" width="136" height="30" rx="6" fill="#1B1F33" stroke="#8E7CC3" stroke-width="1.2"/>
+    <circle cx="16" cy="15" r="4.5" fill="#8E7CC3"/>
+    <text x="29" y="20" fill="#F2F4F8" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">R / TIDYVERSE</text>
+
+    <rect x="148" y="0" width="132" height="30" rx="6" fill="#1B1F33" stroke="#90EE90" stroke-width="1.2"/>
+    <circle cx="164" cy="15" r="4.5" fill="#90EE90"/>
+    <text x="177" y="20" fill="#F2F4F8" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">RNA-SEQ / OMICS</text>
+
+    <rect x="292" y="0" width="142" height="30" rx="6" fill="#1B1F33" stroke="#FF1493" stroke-width="1.2"/>
+    <circle cx="308" cy="15" r="4.5" fill="#FF1493"/>
+    <text x="321" y="20" fill="#F2F4F8" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">PYTHON / AI</text>
+
+    <rect x="446" y="0" width="150" height="30" rx="6" fill="#1B1F33" stroke="#FF6B00" stroke-width="1.2"/>
+    <circle cx="462" cy="15" r="4.5" fill="#FF6B00"/>
+    <text x="475" y="20" fill="#F2F4F8" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">BIOPROCESOS</text>
+  </g>
+
+  <!-- Right-side NERV / EVA visual signature card -->
+  <g transform="translate(950, 56)">
+    <rect x="0" y="0" width="206" height="168" rx="10" fill="#0E101A" stroke="#3B4058" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#FF6B00" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">
+      STATUS // OZONO7
+    </text>
+    <line x1="16" y1="36" x2="190" y2="36" stroke="#252A40" stroke-width="1"/>
+    <text x="16" y="58" fill="#A6AEC8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">LOC : SLP · MX</text>
+    <text x="16" y="78" fill="#A6AEC8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">LAB : FCQ-UASLP</text>
+    <text x="16" y="98" fill="#A6AEC8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">SEIC: COAHUILA</text>
+    <line x1="16" y1="112" x2="190" y2="112" stroke="#252A40" stroke-width="1"/>
+    <text x="16" y="131" fill="#F2F4F8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">PALETTE SYSTEM</text>
+    <rect x="16" y="140" width="28" height="12" rx="3" fill="#8E7CC3"/>
+    <rect x="50" y="140" width="28" height="12" rx="3" fill="#90EE90"/>
+    <rect x="84" y="140" width="28" height="12" rx="3" fill="#FF1493"/>
+    <rect x="118" y="140" width="28" height="12" rx="3" fill="#FF6B00"/>
+    <rect x="152" y="140" width="28" height="12" rx="3" fill="#E63946"/>
+  </g>
+</svg>
